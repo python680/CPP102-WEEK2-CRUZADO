@@ -1,0 +1,25 @@
+Activity 1
+Problem:Ask the user for two number,add them,and display the sum
+Algorithm
+Step 1:Start
+Step 2:Ask the user to enter the first number.Store it as num1.
+Step 3:Ask the user to enter the second number.Store it as num2.
+Step 4:Compute sum=num1 + num2.
+Step 5:Disply sum.
+Step 6:End
+
+Activity 2
+Step 1:Start
+Step 2:Ask the user to enter the grade.Store it a grade.
+Step 3:Check if grade is 60 or above.
+Step 4:if yes diplay "Paqssed".
+Step 5:if no diplay "Failed".
+Step 6:End
+
+Activity3
+Step 1: Start
+Step 2: Ask the user to enter a number. Store it as number.
+Step 3: Check if number is greater than or equal to 0.
+Step 4: If yes, display "Positive".
+Step 5: If no, display "Negative".
+Step 6: End.

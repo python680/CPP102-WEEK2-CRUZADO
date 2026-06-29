@@ -1,0 +1,27 @@
+Activity1
+Start
+INPUT num1
+INPUT num2
+PROCESS sum = num1 + num2
+Display sum
+END
+
+Activity2
+START
+INPUT grade
+IF grade >= 60 THEN
+DISPLAY "Passed"
+ELSE
+DISPLAY "Failed"
+END IF
+END
+
+Activity3
+START
+INPUT number
+IF number >= 0 THEN
+DISPLAY "Positive"
+ELSE
+DISPLAY "Negative"
+END IF
+END
